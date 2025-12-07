@@ -1,0 +1,17 @@
+# Environment
+scrapper_env/
+.venv/
+
+# Byte-compiled / Optimized / DLL files
+__pycache__/
+*.pyc
+
+# Data
+*.xlsx
+~$*.xlsx
+job_report_*.json
+out.txt
+
+# Logs and temporary
+*.log
+*.html
